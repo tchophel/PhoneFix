@@ -1,0 +1,34 @@
+{% load static %}
+<header class="navbar navbar-expand-lg navbar-dark bg-black py-3">
+  <div class="container">
+    <!-- Logo -->
+    <a class="navbar-brand fw-bold text-warning" href="#">
+      <img src="{% static 'images/logo.png' %}" alt="PhoneFix" height="40">
+      PHONE<span class="text-warning">FIX</span>
+    </a>
+
+    <!-- Toggle for mobile -->
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <!-- Nav links -->
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav mx-auto">
+        <li class="nav-item"><a class="nav-link active" href="#">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Products</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Services</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Trade-In</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">About Us</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Contact Us</a></li>
+      </ul>
+
+      <!-- Icons -->
+      <div class="d-flex gap-3">
+        <a href="#" class="text-white"><i class="bi bi-search"></i></a>
+        <a href="#" class="text-white"><i class="bi bi-person"></i></a>
+        <a href="#" class="text-white"><i class="bi bi-bag"></i></a>
+      </div>
+    </div>
+  </div>
+</header>
