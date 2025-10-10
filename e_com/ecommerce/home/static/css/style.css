@@ -60,12 +60,12 @@ body, h1, h2, h3, h4, h5, h6, p, a, .btn, .card-title, .card-text {
 }
 
 .carousel-indicators [data-bs-target]:hover {
-    background-color: #ffc107;
+    background-color: #f97316;
     transform: scale(1.2);
 }
 
 .carousel-indicators .active {
-    background-color: #ffc107;
+    background-color: #f97316;
     transform: scale(1.3);
 }
 
